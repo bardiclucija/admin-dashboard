@@ -1,0 +1,126 @@
+.form-header h3 {
+    color:#283618
+}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-form input {
+  padding: 15px;
+  border: 1px solid #283618;
+  border-radius: 6px;
+  outline:none;
+}
+
+.user-form select {
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #283618;
+  background: white;
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.users-table {
+    min-width: 700px;
+    font-size: 14px;
+    background: white;
+}
+
+.table-mobile {
+  display: none;
+}
+
+.table-desktop {
+  display: block;
+}
+
+.user-card {
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.user-card-header h4 {
+  margin: 0;
+  color: #283618;
+}
+
+.user-card-body p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #444;
+}
+
+.user-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.user-card-actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+.user-card-actions button:hover {
+  opacity: 0.8;
+}
+
+.user-card-actions button:first-child {
+  background: #dda15e;
+  color: white;
+}
+
+.user-card-actions button:last-child {
+  background: #bc6c25;
+  color: white;
+}
+
+/**********************SCREEN SIZE*************************/
+@media (max-width: 1391px) {
+  .actions button {
+    margin-top: 3px;
+  }
+}
+@media (max-width: 1089px) {
+  .card.table-card {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    border: none;
+  }
+
+  .table-wrapper {
+    padding: 0;
+  }
+
+  .table-desktop {
+    display: none;
+  }
+
+  .table-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+}

@@ -1,0 +1,38 @@
+.home-top {
+  display: flex;
+  gap: 20px;
+}
+
+.home-left{
+  flex: 3;
+}
+
+.home-right {
+  flex: 1;
+}
+
+.tasks-board {
+  display: flex;
+  gap: 20px;
+}
+
+.board-title {
+  text-align: left;
+}
+
+.board-title h2{
+  color: #444444;
+}
+
+/******************SCREEN SIZE*************************/
+@media (max-width: 1024px) {
+  .home-top {
+    flex-direction: column;
+  }
+
+  .home-left,
+  .home-right {
+    flex: none;
+    width: 100%;
+  }
+}

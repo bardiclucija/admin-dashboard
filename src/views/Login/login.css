@@ -1,0 +1,143 @@
+/******************************* LOGIN **************************************/
+.login-page {
+  display: flex;
+  height: 100vh;
+  background: #f6f5f5;
+}
+
+.login-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.login-logo img{
+  width: 90px;
+}
+
+.login-logo h1 {
+  size: 30px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #283618;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.login-form input {
+  padding: 15px;
+  border: 1px solid #283618;
+  border-radius: 6px;
+  outline:none;
+}
+
+.forgot {
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: -10px;
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 18px;
+}
+
+.login-right {
+  flex: 1;
+  background: url("../../assets/background.png") no-repeat center;
+  background-size: cover;
+  position: relative;
+  border-radius: 20px 0 0 20px;
+  overflow: hidden;
+}
+
+.login-right::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 50%;
+  left: 35%;
+  right: 5%;
+  z-index: 2;
+  max-width: 80%;
+}
+
+.overlay h1 {
+  font-size: 50px;
+  margin-bottom: 0;
+  color: #f6f5f5;
+}
+
+.overlay p {
+  color: #f6f5f5;
+  margin-top: 5px;
+}
+
+/****************************SCREEN SIZE***********************************/
+
+
+
+@media (max-width: 1157px) {
+  .overlay {
+    left: 11%;
+  }
+}
+
+@media (max-width: 891px) {
+  .login-page {
+    flex-direction: column;
+  }
+
+  .login-right {
+    display: none;
+  }
+
+  .login-left {
+    padding: 20px;
+  }
+
+  .login-form {
+    max-width: 70%;
+  }
+
+  .login-logo img {
+    width: 70px;
+  }
+
+  .login-logo h1 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,11 @@
+.error-card {
+  background: #fff5f5;
+  color: #e63946;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.card {
+    height: auto;
+}
+
